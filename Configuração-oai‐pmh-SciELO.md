@@ -17,7 +17,7 @@ git clone https://github.com/scieloorg/oaipmh
 ```
 
 ## Configuração para Desenvolvimento
-Antes de prosseguir, certifique-se de que o container core-solr-1, responsável pelo Solr, esteja rodando:
+Antes de prosseguir, no projeto core, certifique-se de que o container core-solr-1, responsável pelo Solr, esteja rodando:
 
 1. Verifique o estado do container core-solr-1 executando:
 ```console
